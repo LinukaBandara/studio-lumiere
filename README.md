@@ -1,69 +1,140 @@
-# Studio Lumière — Corrected Clean Hero
+# Studio Lumière
 
-This is the clean replacement build after reverting the broken inline-nav patch.
+A premium editorial wedding photography website concept built with React and Vite, designed around cinematic storytelling, immersive imagery and a refined luxury visual identity.
 
-## Changes
-- Uses the exact approved 4:3 hero image.
-- Hero focal point is shifted lower visually so the groom's full head remains visible.
-- Large editorial typography overlaps the bride on desktop.
-- Desktop uses inline HOME / STORIES / FILMS / JOURNAL / ABOUT navigation.
-- The small circle opens a compact right-side menu panel instead of a giant fullscreen menu.
-- Menu panel is fully scrollable.
-- Mobile uses a full-width scrollable menu with smaller typography.
-- Desktop/mobile hero crops are independent.
+Studio Lumière was created as a portfolio-quality digital experience for a high-end wedding photography brand. The project focuses on presenting stories, films, destinations and the photographer's identity through an art-directed interface rather than a conventional photography template.
 
-## Run
-npm install
-npm run dev
+## ✨ Highlights
 
+- Cinematic editorial hero experience
+- Premium wedding photography presentation
+- Stories and individual story-detail pages
+- Films / cinematic content section
+- Journal and destination content
+- Photographer / artist presentation
+- Contact experience
+- Responsive desktop and mobile layouts
+- Dedicated mobile navigation
+- Route-based page navigation
+- Custom loading experience
+- Motion-driven interactions
+- Editorial typography and image composition
+- Responsive footer system
+- Custom 404 page
+- ARK II design and development credit
 
-## Readability + navigation pass
-- Desktop uses a single navigation only: HOME / STORIES / FILMS / JOURNAL / ABOUT / CONTACT.
-- Removed the duplicate desktop circle/panel navigation.
-- Mobile keeps one compact MENU button and scrollable fullscreen menu.
-- Increased all supporting hero text sizes without changing the main hero heading.
-- Enlarged logo, location label, nav links, index rail, subtitle and scroll prompt.
+## 🖥️ Screenshots
 
+> Add selected screenshots to `docs/screenshots/` as the project documentation is expanded.
 
-## Loader flash fix
-A lightweight critical boot loader is rendered directly by index.html before React or the main stylesheet loads. React then takes over seamlessly, eliminating the white/blank flash before the animated loader.
+Recommended captures:
 
-
-## Critical black-screen fix
-The previous ZIP was missing imports for the new homepage section images, which prevented React from mounting. All new assets are now correctly imported, and the HTML boot layer is removed only after React has successfully initialized.
-
-
-## Final homepage polish
-- Dedicated cinematic films visual.
-- Dedicated photographer portrait in Artist section.
-- Real burgundy feather/floral commission artwork.
-- Five distinct story images.
-- Worldwide destination transition.
-- Larger supporting typography for readability.
-- Upgraded editorial footer with socials and story thumbnail.
-- ARK II credit restored: “Designed & Developed by ARK II”.
-
-
-## Story routing fix
-- Homepage STORIES navbar now opens /stories instead of scrolling to #stories.
-- Homepage ARCHIVE opens /archive.
-- Mobile Stories/Archive links use page routes.
-- Selected Stories homepage cards open their matching Story Detail pages.
-- Footer Stories and latest-story links use page routes.
-
-
-## Inner footer system
-- Stories and Archive now use a simplified Studio Lumière footer.
-- Story Detail pages use a minimal footer.
-- ARK II design/development credit appears on all page types.
-
-
-## Final page suite
+- Desktop homepage / hero
+- Mobile homepage
+- Mobile navigation
+- Stories page
+- Story detail page
+- Films page
 - Journal page
-- About page
+- About / Artist page
 - Destinations page
 - Contact page
-- 404 page
-- Real route wiring from homepage + inner navigation
-- Simplified or minimal footer system with ARK II credit
-- Mobile responsive layouts for all new pages
+- Footer
+
+## 🛠️ Technology Stack
+
+| Category | Technology |
+| --- | --- |
+| Frontend | React 19 |
+| Build tool | Vite 7 |
+| Language | JavaScript / JSX |
+| Animation | Framer Motion |
+| Icons | Lucide React |
+| Styling | CSS |
+| Routing | React-based route handling |
+
+## 📐 Experience & Design
+
+Studio Lumière follows an editorial art-direction approach instead of a standard business-site layout.
+
+The interface emphasizes:
+
+- Large-scale photography
+- Strong editorial typography
+- Controlled whitespace
+- Cinematic composition
+- Subtle motion
+- Story-led navigation
+- Luxury visual presentation
+- Responsive behaviour across screen sizes
+
+The desktop and mobile experiences use different image crops and navigation treatments so the composition remains intentional at every viewport size.
+
+## 📄 Page Structure
+
+The finished project includes:
+
+- Home
+- Stories
+- Story Detail
+- Archive
+- Films
+- Journal
+- About
+- Destinations
+- Contact
+- 404
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start development server
+
+```bash
+npm run dev
+```
+
+### Create production build
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## 🎯 Project Purpose
+
+Studio Lumière is a portfolio / concept project demonstrating the ability to design and develop premium, image-led websites for creative brands and client-facing businesses.
+
+The project explores how branding, typography, photography, motion and responsive frontend development can work together to create a distinctive digital experience.
+
+## 👨‍💻 Development
+
+Designed and developed as part of the ARK II portfolio by **Linuka Bandara**.
+
+The project demonstrates frontend development, responsive design, interaction design, motion, visual storytelling and production-oriented React/Vite implementation.
+
+## 📌 Status
+
+Portfolio / concept project.
+
+The repository contains the frontend implementation and is not presented as a production booking or commerce platform.
+
+## License
+
+Portfolio / personal project — not licensed for reuse.
