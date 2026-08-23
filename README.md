@@ -25,21 +25,39 @@ Studio Lumière was created as a portfolio-quality digital experience for a high
 
 ## 🖥️ Screenshots
 
-> Add selected screenshots to `docs/screenshots/` as the project documentation is expanded.
+### Homepage
 
-Recommended captures:
+![Studio Lumière Hero](docs/screenshots/hero.png)
 
-- Desktop homepage / hero
-- Mobile homepage
-- Mobile navigation
-- Stories page
-- Story detail page
-- Films page
-- Journal page
-- About / Artist page
-- Destinations page
-- Contact page
-- Footer
+### Stories
+
+![Stories](docs/screenshots/stories.png)
+
+### Archive
+
+![Archive](docs/screenshots/archive.png)
+
+### Journal
+
+![Journal](docs/screenshots/journal.png)
+
+### About
+
+![About](docs/screenshots/about.png)
+
+### Contact
+
+![Contact](docs/screenshots/contact.png)
+
+### Mobile Navigation
+
+![Mobile Navigation](docs/screenshots/mbresnavbar.png)
+
+### Footer
+
+![Footer](docs/screenshots/footer.png)
+
+> `loader.png` is retained in the repository as supporting UI documentation rather than a primary showcase image.
 
 ## 🛠️ Technology Stack
 
