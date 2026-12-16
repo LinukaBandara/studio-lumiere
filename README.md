@@ -23,41 +23,11 @@ Studio Lumière was created as a portfolio-quality digital experience for a high
 - Custom 404 page
 - ARK II design and development credit
 
-## 🖥️ Screenshots
+## Visual preview
 
-### Homepage
+![Studio Lumière social preview](public/og-cover.jpg)
 
-![Studio Lumière Hero](docs/screenshots/hero.png)
-
-### Stories
-
-![Stories](docs/screenshots/stories.png)
-
-### Archive
-
-![Archive](docs/screenshots/archive.png)
-
-### Journal
-
-![Journal](docs/screenshots/journal.png)
-
-### About
-
-![About](docs/screenshots/about.png)
-
-### Contact
-
-![Contact](docs/screenshots/contact.png)
-
-### Mobile Navigation
-
-![Mobile Navigation](docs/screenshots/mbresnavbar.png)
-
-### Footer
-
-![Footer](docs/screenshots/footer.png)
-
-> `loader.png` is retained in the repository as supporting UI documentation rather than a primary showcase image.
+Explore the [page layouts](src/App.jsx), [responsive styles](src/App.css) and [QA notes](QA-NOTES.md). Run the site locally to see the navigation and motion.
 
 ## 🛠️ Technology Stack
 
